@@ -1,0 +1,19 @@
+{
+  "name": "sod-ecosystem",
+  "version": "3.5.0",
+  "private": true,
+  "type": "module",
+  "description": "SØD Ecosystem V3.5.0 — Semillas Marketplace premium sobre V3.4, con Elementos Genesis, 165 Semillas, Mercado, Tesoros y filtros funcionales",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "vercel-build": "npm run build",
+    "check": "node scripts/check.mjs",
+    "test": "npm run build && node tests/safe-access.mjs && node tests/domain.mjs && node tests/visual.mjs && node tests/library-v5.mjs && node tests/library-abundant.mjs && node tests/videoteca.mjs && node tests/conversation-ui.mjs && node tests/v3.mjs && node tests/universe-architecture.mjs && node tests/habits-v34.mjs && node tests/seeds-v35.mjs && node tests/runtime-routes.mjs && node tests/hub-panorama.mjs && node tests/hub-floating-icons.mjs && node tests/smoke.mjs && node tests/vercel.mjs",
+    "validate": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
